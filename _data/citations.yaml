@@ -19,86 +19,6 @@
   - CCF-B
   - JCR-Q1
   - RA-L
-- id: doi:10.1109/TMM.2021.3073279
-  title: Feature Estimations Based Correlation Distillation for Incremental Image
-    Retrieval
-  authors:
-  - Wei Chen
-  - Yu Liu
-  - Nan Pu
-  - Weiping Wang
-  - Li Liu
-  - Michael S. Lew
-  publisher: IEEE Transactions on Multimedia
-  date: '2022-01-01'
-  link: https://doi.org/g9f88f
-  type: journal
-  tags:
-  - CCF-B
-  - JCR-Q1
-  - TMM
-  plugin: sources.py
-  file: sources-2022.yaml
-- id: doi:10.1145/3503161.3548234
-  title: Meta Reconciliation Normalization for Lifelong Person Re-Identification
-  authors:
-  - Nan Pu
-  - Yu Liu
-  - Wei Chen
-  - Erwin M. Bakker
-  - Michael S. Lew
-  publisher: Proceedings of the 30th ACM International Conference on Multimedia
-  date: '2022-10-10'
-  link: https://doi.org/g9f88k
-  type: paper
-  tags:
-  - CCF-A
-  - ACM-MM
-  plugin: sources.py
-  file: sources-2022.yaml
-- id: doi:10.1109/CVPR52688.2022.00467
-  title: 'Segment, Magnify and Reiterate: Detecting Camouflaged Objects the Hard Way'
-  authors:
-  - Qi Jia
-  - Shuilian Yao
-  - Yu Liu
-  - Xin Fan
-  - Risheng Liu
-  - Zhongxuan Luo
-  publisher: 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
-  date: '2022-06-01'
-  link: https://doi.org/g9f88m
-  type: paper
-  image: images/publications/2022/Segment_Magnify_and_Reiterate_Detecting_Camouflaged_Objects_the_Hard_Way.png
-  buttons:
-  - type: source
-  - link: https://github.com/dlut-dimt/SegMaR
-  repo: dlut-dimt/SegMaR
-  tags:
-  - CCF-A
-  - CVPR
-  plugin: sources.py
-  file: sources-2022.yaml
-- id: doi:10.1109/TNNLS.2022.3191674
-  title: Hierarchical Similarity Learning for Aliasing Suppression Image Super-Resolution
-  authors:
-  - Yuqing Liu
-  - Qi Jia
-  - Jian Zhang
-  - Xin Fan
-  - Shanshe Wang
-  - Siwei Ma
-  - Wen Gao
-  publisher: IEEE Transactions on Neural Networks and Learning Systems
-  date: '2024-02-01'
-  link: https://doi.org/g5gbzm
-  type: journal
-  tags:
-  - CCF-B
-  - JCR-Q1
-  - TNNLS
-  plugin: sources.py
-  file: sources-2022.yaml
 - id: doi:10.1016/j.patcog.2021.107983
   title: Integrating information theory and adversarial learning for cross-modal retrieval
   authors:
@@ -228,6 +148,86 @@
   - TCSVT
   plugin: sources.py
   file: sources-2021.yaml
+- id: doi:10.1109/TMM.2021.3073279
+  title: Feature Estimations Based Correlation Distillation for Incremental Image
+    Retrieval
+  authors:
+  - Wei Chen
+  - Yu Liu
+  - Nan Pu
+  - Weiping Wang
+  - Li Liu
+  - Michael S. Lew
+  publisher: IEEE Transactions on Multimedia
+  date: '2022-01-01'
+  link: https://doi.org/g9f88f
+  type: journal
+  tags:
+  - CCF-B
+  - JCR-Q1
+  - TMM
+  plugin: sources.py
+  file: sources-2022.yaml
+- id: doi:10.1145/3503161.3548234
+  title: Meta Reconciliation Normalization for Lifelong Person Re-Identification
+  authors:
+  - Nan Pu
+  - Yu Liu
+  - Wei Chen
+  - Erwin M. Bakker
+  - Michael S. Lew
+  publisher: Proceedings of the 30th ACM International Conference on Multimedia
+  date: '2022-10-10'
+  link: https://doi.org/g9f88k
+  type: paper
+  tags:
+  - CCF-A
+  - ACM-MM
+  plugin: sources.py
+  file: sources-2022.yaml
+- id: doi:10.1109/CVPR52688.2022.00467
+  title: 'Segment, Magnify and Reiterate: Detecting Camouflaged Objects the Hard Way'
+  authors:
+  - Qi Jia
+  - Shuilian Yao
+  - Yu Liu
+  - Xin Fan
+  - Risheng Liu
+  - Zhongxuan Luo
+  publisher: 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  date: '2022-06-01'
+  link: https://doi.org/g9f88m
+  type: paper
+  image: images/publications/2022/Segment_Magnify_and_Reiterate_Detecting_Camouflaged_Objects_the_Hard_Way.png
+  buttons:
+  - type: source
+  - link: https://github.com/dlut-dimt/SegMaR
+  repo: dlut-dimt/SegMaR
+  tags:
+  - CCF-A
+  - CVPR
+  plugin: sources.py
+  file: sources-2022.yaml
+- id: doi:10.1109/TNNLS.2022.3191674
+  title: Hierarchical Similarity Learning for Aliasing Suppression Image Super-Resolution
+  authors:
+  - Yuqing Liu
+  - Qi Jia
+  - Jian Zhang
+  - Xin Fan
+  - Shanshe Wang
+  - Siwei Ma
+  - Wen Gao
+  publisher: IEEE Transactions on Neural Networks and Learning Systems
+  date: '2024-02-01'
+  link: https://doi.org/g5gbzm
+  type: journal
+  tags:
+  - CCF-B
+  - JCR-Q1
+  - TNNLS
+  plugin: sources.py
+  file: sources-2022.yaml
 - id: doi:10.1109/TCSVT.2023.3331780
   title: Edge-Aware Correlation Learning for Unsupervised Progressive Homography Estimation
   authors:
@@ -776,67 +776,6 @@
   - JCR-Q1
   plugin: sources.py
   file: sources-2024.yaml
-- id: doi:10.1609/aaai.v40i8.37529
-  title: 'RSOD: Reliability-Guided Sonar Image Object Detection with Extremely Limited
-    Labels'
-  authors:
-  - Chengzhou Li
-  - Ping Guo
-  - Guanchen Meng
-  - Qi Jia
-  - Jinyuan Liu
-  - Zhu Liu
-  - Xiaokang Liu
-  - Yu Liu
-  - Zhongxuan Luo
-  - Xin Fan
-  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
-  date: '2026-03-14'
-  link: https://doi.org/hb75dc
-  type: paper
-  tags:
-  - CCF-A
-  - AAAI
-  plugin: sources.py
-  file: sources-2026.yaml
-- id: doi:10.1609/aaai.v40i5.37371
-  title: Learning 3D Occupancy from Beam Overlap in 2D Rotating mmWave Radar
-  authors:
-  - Yu Du
-  - Ruifeng Nie
-  - Long Ma
-  - Chengpei Xu
-  - Yu Liu
-  - Weimin Wang
-  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
-  date: '2026-03-14'
-  link: https://doi.org/hb75dd
-  type: paper
-  tags:
-  - CCF-A
-  - AAAI
-  plugin: sources.py
-  file: sources-2026.yaml
-- id: doi:10.1609/aaai.v40i28.39568
-  title: Time Series Class-Incremental Learning via Confidence-guided Mask Distillation
-    and Prototype-guided Contrastive Learning
-  authors:
-  - Yu Liu
-  - Haoqin Yang
-  - Jinping Sui
-  - Hui Wang
-  - Haipeng Li
-  - Weimin Wang
-  - Qi Jia
-  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
-  date: '2026-03-14'
-  link: https://doi.org/hb75df
-  type: paper
-  tags:
-  - CCF-A
-  - AAAI
-  plugin: sources.py
-  file: sources-2026.yaml
 - id: doi:10.1145/3746027.3755152
   title: Physics-Guided Sonar Image Fine-grained Recognition under Scarce Annotations
   authors:
@@ -936,3 +875,64 @@
   - CVIU
   plugin: sources.py
   file: sources-2025.yaml
+- id: doi:10.1609/aaai.v40i8.37529
+  title: 'RSOD: Reliability-Guided Sonar Image Object Detection with Extremely Limited
+    Labels'
+  authors:
+  - Chengzhou Li
+  - Ping Guo
+  - Guanchen Meng
+  - Qi Jia
+  - Jinyuan Liu
+  - Zhu Liu
+  - Xiaokang Liu
+  - Yu Liu
+  - Zhongxuan Luo
+  - Xin Fan
+  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
+  date: '2026-03-14'
+  link: https://doi.org/hb75dc
+  type: paper
+  tags:
+  - CCF-A
+  - AAAI
+  plugin: sources.py
+  file: sources-2026.yaml
+- id: doi:10.1609/aaai.v40i5.37371
+  title: Learning 3D Occupancy from Beam Overlap in 2D Rotating mmWave Radar
+  authors:
+  - Yu Du
+  - Ruifeng Nie
+  - Long Ma
+  - Chengpei Xu
+  - Yu Liu
+  - Weimin Wang
+  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
+  date: '2026-03-14'
+  link: https://doi.org/hb75dd
+  type: paper
+  tags:
+  - CCF-A
+  - AAAI
+  plugin: sources.py
+  file: sources-2026.yaml
+- id: doi:10.1609/aaai.v40i28.39568
+  title: Time Series Class-Incremental Learning via Confidence-guided Mask Distillation
+    and Prototype-guided Contrastive Learning
+  authors:
+  - Yu Liu
+  - Haoqin Yang
+  - Jinping Sui
+  - Hui Wang
+  - Haipeng Li
+  - Weimin Wang
+  - Qi Jia
+  publisher: Proceedings of the AAAI Conference on Artificial Intelligence
+  date: '2026-03-14'
+  link: https://doi.org/hb75df
+  type: paper
+  tags:
+  - CCF-A
+  - AAAI
+  plugin: sources.py
+  file: sources-2026.yaml
